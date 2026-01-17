@@ -4,11 +4,28 @@ include_once "config.php";
 
 $response = array('success' => false, 'message' => '');
 
+function generateRandomID() {
+    
+    return bin2hex(random_bytes(16));
+}
+
+function sendVerificationEmail($email, $otp) {
+    $mail = require __DIR__ . "/mailer.php";   
+    $mail->setFrom('tori.team.message@gmail.com', 'Tori');
+    $mail->addAddress($email, $fname);
+    $mail->Subject = 'Verify Your Account';
+    $mail->Body = 'This is your OTP ' . $otp;
+
+    if (!$mail->send()) {
+        error_log('Email sending failed: ' . $mail->ErrorInfo);
+    }
+}
+
 $fname = mysqli_real_escape_string($conn, $_POST[ucfirst('Fname')]);
 $lname = mysqli_real_escape_string($conn, $_POST[ucfirst('Lname')]);
 $email = mysqli_real_escape_string($conn, $_POST['Email']);
 $nickname = mysqli_real_escape_string($conn, $_POST['Nickname']);
-$password = mysqli_real_escape_string($conn, md5($_POST['Password']));
+$password = password_hash($_POST['Password'], PASSWORD_BCRYPT);
 $Role = 'user';
 $verification_status = '0';
 
