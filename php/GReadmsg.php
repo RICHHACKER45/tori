@@ -22,7 +22,7 @@
                 }else{
                     ?>
                           <div class="chat reciever">
-                                <span class = "nnmm"><?= $data["Nickname"]?></span>
+                                <span class = "nnmm">@<?= $data["Nickname"]?></span>
                                 <div class="details">
                                     <p><?= $data["msg"]?></p>
                                 </div>

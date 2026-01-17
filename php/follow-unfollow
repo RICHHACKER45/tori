@@ -1,0 +1,66 @@
+
+<?php
+
+if($_POST['action'] == 'follow')
+	{
+		$query = "
+		INSERT INTO tbl_follow 
+		(sender_id, receiver_id) 
+		VALUES ('".$_POST["sender_id"]."', '".$_SESSION["user_id"]."')
+		";
+		$statement = $connect->prepare($query);
+		if($statement->execute())
+		{
+			$sub_query = "
+			UPDATE tbl_twitter_user SET follower_number = follower_number + 1 WHERE user_id = '".$_POST["sender_id"]."'
+			";
+			$statement = $connect->prepare($sub_query);
+			$statement->execute();
+            /*
+			$notification_text = '<b>' . Get_user_name($connect, $_SESSION["user_id"]) . '</b> has follow you.';
+
+			$insert_query = "
+			INSERT INTO tbl_notification 
+			(notification_receiver_id, notification_text, read_notification) 
+			VALUES ('".$_POST["sender_id"]."', '".$notification_text."', 'no')
+			";
+
+			$statement = $connect->prepare($insert_query);
+			$statement->execute();
+            */
+		}
+
+	}
+
+	if($_POST['action'] == 'unfollow')
+	{
+		$query = "
+		DELETE FROM tbl_follow 
+		WHERE sender_id = '".$_POST["sender_id"]."' 
+		AND receiver_id = '".$_SESSION["user_id"]."'
+		";
+		$statement = $connect->prepare($query);
+		if($statement->execute())
+		{
+			$sub_query = "
+			UPDATE tbl_twitter_user 
+			SET follower_number = follower_number - 1 
+			WHERE user_id = '".$_POST["sender_id"]."'
+			";
+			$statement = $connect->prepare($sub_query);
+			$statement->execute();
+            /*
+			$notification_text = '<b>' . Get_user_name($connect, $_SESSION["user_id"]) . '</b> has unfollow you.';
+
+			$insert_query = "
+			INSERT INTO tbl_notification 
+			(notification_receiver_id, notification_text, read_notification) 
+			VALUES ('".$_POST["sender_id"]."', '".$notification_text."', 'no')
+			";
+			$statement = $connect->prepare($insert_query);
+
+			$statement->execute();
+
+            */
+		}
+	}

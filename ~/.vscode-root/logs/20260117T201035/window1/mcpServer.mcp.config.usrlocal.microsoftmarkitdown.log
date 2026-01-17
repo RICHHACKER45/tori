@@ -1,0 +1,5 @@
+2026-01-17 20:11:01.108 [info] Starting server microsoft/markitdown
+2026-01-17 20:11:01.108 [info] Connection state: Starting
+2026-01-17 20:11:01.108 [info] Starting server from LocalProcess extension host
+2026-01-17 20:11:01.121 [info] Connection state: Starting
+2026-01-17 20:11:01.123 [info] Connection state: Error spawn uvx ENOENT

@@ -2,32 +2,53 @@ const form = document.querySelector(".signup form");
 const continueBtn = form.querySelector(".button input");
 const errorText = form.querySelector(".error-txt");
 
-form.addEventListener("submit", (e) => {
+let isSubmitting = false;
+
+form.addEventListener("submit", (e) => { 
     e.preventDefault();
+    handleSignup();
 });
 
-continueBtn.addEventListener("click", async () => {
-    try {
+continueBtn.addEventListener("click", () => {
+    handleSignup();
+});
+
+function handleSignup() {
+    if (!isSubmitting) {
+        isSubmitting = true;
+        continueBtn.disabled = true;
         const formData = new FormData(form);
+        sendData(formData);
+    }
+}
+
+async function sendData(formData) {
+    try {
         const response = await fetch("../php/Signup.php", {
             method: "POST",
             body: formData,
         });
 
         if (response.ok) {
-            const data = await response.json();
-            console.log(data);
+            // Use .text() if your PHP echoes a string like "success"
+            const data = await response.text();
+            console.log("Server Response:", data);
 
-            if (data.success) {
-                window.location.replace("verifyArea.php");
+            // FIX: Redirect if data is exactly "success"
+            if (data.trim() === "success") {
+                window.location.href = "verifyArea.php";
             } else {
-                errorText.textContent = data.message;
+                // Display PHP error message (e.g., "Email already exists")
+                errorText.textContent = data;
                 errorText.style.display = "block";
             }
         } else {
-            console.error("Error:", response.statusText);
+            console.error("Server Error:", response.statusText);
         }
     } catch (error) {
-        console.error("Error:", error);
+        console.error("Network Error:", error);
+    } finally {
+        isSubmitting = false;
+        continueBtn.disabled = false;
     }
-});
+}

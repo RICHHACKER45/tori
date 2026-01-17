@@ -1,5 +1,6 @@
 //eto yung code para ma read ang message sa database
 let gchatbox = document.querySelector(".g-chat-box");
+
 setInterval(()=> {
     fetch("../php/GReadmsg.php").then(
         r=>{
@@ -43,4 +44,24 @@ function update(){
 
         }
     )
+
 }
+
+function like(){
+    let msgl = "👍";
+    fetch(`../php/addMsg.php?msg=${msgl}`).then(
+        r=>{
+            if(r.ok){
+                return r.text();
+            }
+        }
+    ).then(
+        d=>{
+			
+            gchatbox.scrollTop = (gchatbox.scrollHeight-gchatbox.clientHeight);
+
+        }
+    )
+
+}
+

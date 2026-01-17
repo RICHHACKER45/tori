@@ -10,7 +10,11 @@
 			$sql = mysqli_query($conn, "INSERT INTO messages (incoming_msg_id, outgoing_msg_id, msg)
 			                    VALUES ({$incoming_id}, {$outgoing_id}, '{$message}')") or die();
 		}
+
+	
 	}else{
-		header("../loginArea.php");
+		header("../LoginArea.php");
 	}
+
+
 ?>

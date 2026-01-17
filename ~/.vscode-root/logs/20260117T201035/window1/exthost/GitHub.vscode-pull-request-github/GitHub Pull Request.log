@@ -1,0 +1,27 @@
+2026-01-17 20:10:42.843 [warning] /root/.ssh/config: ENOENT: no such file or directory, open '/root/.ssh/config'
+2026-01-17 20:10:42.843 [info] [Activation] Extension version: 0.126.0
+2026-01-17 20:10:42.843 [info] [TemporaryState] Error in initialization: Unable to delete nonexistent file 'vscode-userdata:/opt/lampp/htdocs/Tori/~/.vscode-root/User/globalStorage/github.vscode-pull-request-github/temp'
+2026-01-17 20:10:43.058 [info] [Activation] Registering built in git provider.
+2026-01-17 20:10:43.058 [info] [Activation] Looking for git repository
+2026-01-17 20:10:43.058 [info] [Activation] Found 0 repositories during activation
+2026-01-17 20:10:43.058 [info] [Activation] Git repository found, initializing review manager and pr tree view.
+2026-01-17 20:10:43.059 [info] [GitAPI] Registering git provider
+2026-01-17 20:10:43.085 [info] [GitPostCommitCommands] Trying to register post commit commands.
+2026-01-17 20:12:13.745 [warning] /root/.ssh/config: ENOENT: no such file or directory, open '/root/.ssh/config'
+2026-01-17 20:12:13.745 [info] [Activation] Extension version: 0.126.0
+2026-01-17 20:12:14.075 [info] [Activation] Registering built in git provider.
+2026-01-17 20:12:14.075 [info] [Activation] Looking for git repository
+2026-01-17 20:12:14.075 [info] [Activation] Found 0 repositories during activation
+2026-01-17 20:12:14.075 [info] [Activation] Git repository found, initializing review manager and pr tree view.
+2026-01-17 20:12:14.082 [info] [GitAPI] Registering git provider
+2026-01-17 20:12:14.082 [info] [Review+0] Validate state in progress
+2026-01-17 20:12:14.082 [info] [Review+0] Validating state...
+2026-01-17 20:12:14.185 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-01-17 20:12:14.185 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /opt/lampp/htdocs/Tori
+2026-01-17 20:12:14.186 [info] [FolderRepositoryManager+0] Trying to use globalState for assignableUsers.
+2026-01-17 20:12:14.194 [info] [GitPostCommitCommands] Trying to register post commit commands.
+2026-01-17 20:12:14.216 [info] [Review+0] No matching pull request metadata found locally for current branch fixing-&-patching-tori2.0
+2026-01-17 20:12:14.227 [info] [FolderRepositoryManager+0] GlobalState does not exist for assignableUsers.
+2026-01-17 20:12:14.229 [info] [Review+0] No matching pull request metadata found on GitHub for current branch fixing-&-patching-tori2.0
+2026-01-17 20:12:19.062 [info] [Activation] Repo state for file:///opt/lampp/htdocs/Tori changed.
+2026-01-17 20:12:19.062 [info] [Activation] Repo file:///opt/lampp/htdocs/Tori has already been setup.

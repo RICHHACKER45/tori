@@ -3,7 +3,7 @@ const form = document.querySelector(".login form"),
       errorText = form.querySelector(".error-txt");
 
 form.addEventListener("submit", (e) => {
-    e.preventDefault();
+    e.preventDefault(); // Prevents the page from refreshing when the form is submitted
 });
 
 continueBtn.addEventListener("click", () => {
@@ -15,9 +15,13 @@ continueBtn.addEventListener("click", () => {
     })
     .then(response => response.text())
     .then(data => {
-        if (data === "success") {
-            window.location.replace("usersArea.php");
+        // FIX 1: Correct the logical comparison
+        // Trim whitespace to handle hidden characters from PHP (like extra spaces/newlines)
+        if (data.trim() === "success") {
+            // FIX 2: Correct redirect method
+            window.location.href = "usersArea.php";
         } else {
+            // Display the error message from PHP if login fails
             errorText.textContent = data;
             errorText.style.display = "block";
         }

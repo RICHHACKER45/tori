@@ -1,0 +1,8 @@
+2026-01-17 20:10:42.926 [info] GitLens v17.9.0 activating in Visual Studio Code (1.108.1) on the desktop; mode=production, language='en', logLevel='warn', defaultDateLocale='null' (vscode|af40ffb4aec7805a4631003e8f6dcb7585c16768bc0c645915fd80098b295315|c75ec19e-fc39-4d4d-b8d7-a04adf4c41ba1768651838324)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2026-01-17 20:10:46.932 [info] [2026-01-17 12:10:46.477] Failed to delete CLI proxy README: EntryNotFound (FileSystemError): Unable to delete nonexistent file 'vscode-userdata:/opt/lampp/htdocs/Tori/~/.vscode-root/User/globalStorage/eamodio.gitlens/README.md'
+
+2026-01-17 20:12:14.007 [info] GitLens v17.9.0 activating in Visual Studio Code (1.108.1) on the desktop; mode=production, language='en', logLevel='warn', defaultDateLocale='null' (vscode|af40ffb4aec7805a4631003e8f6dcb7585c16768bc0c645915fd80098b295315|594c107f-048a-48c3-8d0b-c8a05be511de1768651921897)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+

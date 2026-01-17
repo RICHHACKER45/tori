@@ -25,7 +25,7 @@
   <div class="vbody">
    <div class="vform" style="text-align: center;">
      <h2 id="vhead">Verify Your Account</h2>
-     <p>We emailed you the four digit otp code to Enter the code below to confirm your email address..</p>
+     <p>We emailed you the four digit otp code to Enter the code below to confirm your email address(check your spam folder)..</p>
      <form id="formv" action="#" autocomplete="off" >
         <div class="v-error"></div>
             <div class="v-input-field">

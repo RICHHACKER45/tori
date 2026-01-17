@@ -52,7 +52,7 @@
 			  <input type="submit" Value="Create Account">
 			</div>
 		</form>
-		<div class="link">Already signed up? <a href="loginArea.php">Login now</a></div>
+		<div class="link">Already signed up? <a href="LoginArea.php">Login now</a></div>
 	  </section>
 	</div>
    </div>

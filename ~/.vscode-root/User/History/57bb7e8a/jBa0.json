@@ -1,0 +1,5 @@
+{
+    "chat.mcp.gallery.enabled": true,
+    "workbench.iconTheme": "material-icon-theme",
+    "files.autoSave": "afterDelay"
+}

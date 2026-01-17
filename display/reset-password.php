@@ -1,6 +1,6 @@
 
 
-<html>
+<!DOCTYPE html>
  <head lang="en">
    <meta charset="UTF-8">
    <title>TORI</title>
@@ -33,7 +33,7 @@
 			  <input type="submit" Value="RESET PASSWORD">
 			</div>
 		</form>
-		<div class="link">Not yet signed up? <a href="signupArea.php">Signup now</a></div>
+		<div class="link">Not yet signed up? <a href="SignupArea.php">Signup now</a></div>
 	  </section>
 	</div>
    </div>

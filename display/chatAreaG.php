@@ -36,9 +36,14 @@
 					
 		</div>
 		<div class="typing-area input_msg">
-		  <input type="text" name="message" class="input-field" id="input_msg" placeholder="Type a message here...">
-		  <button onclick="update()"><i class="fab fa-telegram-plane"></i></button>
-		</div>
+        <div class="tpi">
+          <label for="custom-file-input" class="custom-file-label"><i class="	fas fa-images"></i></label>
+          <input type="file" id="custom-file-input" class="hidden-file-input">
+          <input type="text" name="message" class="input-field" id="input_msg" placeholder="Type a message here...">
+          <button onclick="update()" class="tbtnt"><i class="fab fa-telegram-plane"></i></button>
+			  	<button onclick="like()" class="like"><i class="fa fa-thumbs-up"></i></button>
+        </div>
+      </div>
 	  </section>
 	</div>
    </div>

@@ -1,4 +1,11 @@
+<?php
+session_start();
 
+if (!empty($_SESSION['unique_id'])) {
+    header("Location: usersArea.php");
+    
+}
+?>
 
 <?php include_once "../php/ulokohehe.php"?>
  <body>
@@ -27,7 +34,7 @@
 			  <input type="submit" Value="Login">
 			</div>
 		</form>
-		<div class="link">Not yet signed up? <a href="signupArea.php">Signup now</a></div>
+		<div class="link">Not yet signed up? <a href="SignupArea.php">Signup now</a></div>
 	  </section>
 	</div>
    </div>

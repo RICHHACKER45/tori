@@ -1,0 +1,106 @@
+2026-01-17 20:10:40.124 [info] Extension host with pid 5464 started
+2026-01-17 20:10:40.438 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-17 20:10:40.482 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 20:10:40.550 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-17 20:10:40.595 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-17 20:10:40.678 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 20:10:40.864 [info] Eager extensions activated
+2026-01-17 20:10:40.891 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:40.937 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:40.967 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:41.118 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:41.119 [info] ExtensionService#_doActivateExtension GitHub.vscode-pull-request-github, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:41.376 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-azure-mcp-server, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:41.717 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:41.737 [info] ExtensionService#_doActivateExtension vscodevim.vim, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:41.877 [info] ExtensionService#_doActivateExtension yandeu.five-server, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:10:43.072 [error] Error: chatParticipant must be declared in package.json: copilot-swe-agent
+    at yZt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:520:10001)
+2026-01-17 20:10:43.589 [error] Error: ENOENT: no such file or directory, open '/opt/lampp/htdocs/Tori/~/.vscode-root/User/globalStorage/vscodevim.vim/.registers'
+2026-01-17 20:10:51.614 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 20:10:51.640 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 20:10:51.716 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 20:12:01.471 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 20:12:01.496 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2026-01-17 20:12:01.500 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+	at Object.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:134355)
+	at Hw.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24779)
+	at Hw.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24875)
+	at Object.dispose (/root/.vscode/extensions/eamodio.gitlens-17.9.0/dist/gitlens.js:118:28506)
+	at /root/.vscode/extensions/eamodio.gitlens-17.9.0/dist/gitlens.js:828:58600
+	at Array.forEach (<anonymous>)
+	at Object.dispose (/root/.vscode/extensions/eamodio.gitlens-17.9.0/dist/gitlens.js:828:58581)
+	at Zi (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+	at xR.b (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15172)
+	at xR.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+	at kK.eb (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12045)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-01-17 20:12:01.506 [error] Error: ENOENT: no such file or directory, open '/opt/lampp/htdocs/Tori/~/.vscode-root/User/globalStorage/vscodevim.vim/.registers'
+2026-01-17 20:12:01.507 [info] Extension host with pid 5464 exiting with code 0
+2026-01-17 20:12:02.941 [info] Extension host with pid 5731 started
+2026-01-17 20:12:02.941 [info] Skipping acquiring lock for /opt/lampp/htdocs/Tori/~/.vscode-root/User/workspaceStorage/20dbcd94b081c76102232fcfc7381656.
+2026-01-17 20:12:03.075 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-17 20:12:03.103 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 20:12:03.181 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-01-17 20:12:03.224 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 20:12:03.519 [info] ExtensionService#_doActivateExtension zobo.php-intellisense, startup: true, activationEvent: 'workspaceContains:**/*.php'
+2026-01-17 20:12:03.844 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 20:12:03.853 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 20:12:03.921 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 20:12:06.272 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-01-17 20:12:06.380 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-azure-mcp-server, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:06.382 [info] ExtensionService#_doActivateExtension yandeu.five-server, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:06.672 [warning] [Decorations] CAPPING events from decorations provider vscode.git 505
+2026-01-17 20:12:06.763 [warning] [Decorations] CAPPING events from decorations provider vscode.git 505
+2026-01-17 20:12:08.791 [warning] [Decorations] CAPPING events from decorations provider vscode.git 506
+2026-01-17 20:12:13.176 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:13.178 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:13.192 [info] ExtensionService#_doActivateExtension eamodio.gitlens, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:13.276 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:13.277 [info] ExtensionService#_doActivateExtension GitHub.vscode-pull-request-github, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:13.382 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:13.397 [info] ExtensionService#_doActivateExtension vscodevim.vim, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 20:12:14.034 [warning] [Decorations] CAPPING events from decorations provider vscode.git 507
+2026-01-17 20:12:14.084 [error] Error: chatParticipant must be declared in package.json: copilot-swe-agent
+    at yZt.$registerAgent (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:520:10001)
+2026-01-17 20:12:14.720 [error] Error: ENOENT: no such file or directory, open '/opt/lampp/htdocs/Tori/~/.vscode-root/User/globalStorage/vscodevim.vim/.registers'
+2026-01-17 20:12:19.060 [warning] [Decorations] CAPPING events from decorations provider vscode.git 508
+2026-01-17 20:12:24.089 [warning] [Decorations] CAPPING events from decorations provider vscode.git 508
+2026-01-17 20:13:19.326 [warning] [Decorations] CAPPING events from decorations provider vscode.git 512
+2026-01-17 20:13:24.358 [warning] [Decorations] CAPPING events from decorations provider vscode.git 512
+2026-01-17 20:13:29.396 [warning] [Decorations] CAPPING events from decorations provider vscode.git 512
+2026-01-17 20:13:34.446 [warning] [Decorations] CAPPING events from decorations provider vscode.git 512
+2026-01-17 20:13:46.338 [info] Eager extensions activated
+2026-01-17 20:14:41.654 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 20:14:41.685 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2026-01-17 20:14:41.688 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+	at Object.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:134355)
+	at Hw.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24779)
+	at Hw.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:24875)
+	at Object.dispose (/root/.vscode/extensions/eamodio.gitlens-17.9.0/dist/gitlens.js:118:28506)
+	at /root/.vscode/extensions/eamodio.gitlens-17.9.0/dist/gitlens.js:828:58600
+	at Array.forEach (<anonymous>)
+	at Object.dispose (/root/.vscode/extensions/eamodio.gitlens-17.9.0/dist/gitlens.js:828:58581)
+	at Zi (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+	at xR.b (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15172)
+	at xR.dispose (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+	at kK.eb (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12045)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-01-17 20:14:41.694 [error] Error: ENOENT: no such file or directory, open '/opt/lampp/htdocs/Tori/~/.vscode-root/User/globalStorage/vscodevim.vim/.registers'
+2026-01-17 20:14:41.694 [info] Extension host with pid 5731 exiting with code 0

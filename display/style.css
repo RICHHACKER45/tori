@@ -210,6 +210,66 @@ input[type=file]::file-selector-button:hover {
     margin:0;	
 }
 
+/*dito yung sa notif system and friend request system*/
+.sfcon{
+	height: 92vh;
+	width: 100%;
+	display: flex;
+	background-color:white;
+	flex-direction: column;
+	align-items: center;
+}
+
+.sfcon .all-users-list{
+	height: 75vh;
+	width: 80%;
+	
+	overflow-y:auto;
+
+}
+
+
+.reqcon{
+	height: 92vh;
+	width: 100%;
+	background-color: white;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.reqcon .title-con{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	width:90%;
+	margin-top: 5px;
+}
+
+.reqcon .title-con button {
+	border: none;
+	
+}
+
+.reqcon .title-con button i{
+	font-size: 2em;
+}
+
+
+.reqcon .title-con .title{
+	font-size: 1.8em;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+.reqcon .listofrequest{
+	width: 90%;
+	height: 78vh;
+}
+
+/* .reqcon .listofrequest{} */
+
 .top{
 	width:100%;
 	height:8vh;
@@ -236,7 +296,7 @@ input[type=file]::file-selector-button:hover {
 	flex-direction:row;
 	justify-content:space-evenly;
 	align-items:center;
-	width:350px;
+	width:370px;
 	list-style:none;
 }
 
@@ -320,7 +380,7 @@ input[type=file]::file-selector-button:hover {
 .userscon{
 	
 	width:100%;
-	height:100vh;
+	height:93vh;
 	display:flex;
 	flex-direction:row;
 }
@@ -344,8 +404,8 @@ input[type=file]::file-selector-button:hover {
 }
 
 .mbogart .form{
-	min-height:78vh;
-	max-height:78vh;
+	min-height:70vh;
+	max-height:70vh;
 	overflow-y:auto;
 	background:#f7f7f7;
 	padding:10px 30px 20px 30px;
@@ -402,8 +462,9 @@ input[type=file]::file-selector-button:hover {
 
 
 .mbogart .typing-field{
-	height:12vh;
+	height:15vh;
 	display:flex;
+	width:100%;
 	
 }
 
@@ -538,6 +599,19 @@ input[type=file]::file-selector-button:hover {
 
 
 
+.sfcon .search{
+	margin:20px 0;
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	position:relative;
+	width:80%;
+	border:grey 1px solid;
+	border-radius:0 5px 5px 0;
+	padding-left:3px;
+	
+}
+
 .users .search{
 	margin:20px 0;
 	display:flex;
@@ -552,11 +626,12 @@ input[type=file]::file-selector-button:hover {
 }
 
 
-
+.sfcon .search .text,
 .users .search .text{
 	font-size:18px;
 }
 
+.sfcon .search input,
 .users .search input{
 	position:absolute;
 	height:42px;
@@ -571,11 +646,13 @@ input[type=file]::file-selector-button:hover {
 	transition:all 0.3s ease;
 }
 
+.sfcon .search input.active,
 .users .search input.active{
 	opacity:1;
 	pointer-events:auto;
 }
 
+.sfcon .search button,
 .users .search button{
 	width:47px;
 	height:42px;
@@ -589,11 +666,13 @@ input[type=file]::file-selector-button:hover {
 	transition:all 0.2s ease;
 }
 
+.sfcon .search button.active,
 .users .search button.active{
 	color:#fff;
 	background:#333;
 }
 
+.sfcon .search button.active i::before,
 .users .search button.active i::before{
 	content:" \f00d ";
 }
@@ -601,7 +680,7 @@ input[type=file]::file-selector-button:hover {
 /* ito na yung part na kung saan makikita yung mga users*/
 
 .users-list{
-	max-height:345px;
+	max-height:57vh;
 	overflow-y:auto;
 }
 
@@ -609,6 +688,36 @@ input[type=file]::file-selector-button:hover {
 	width:0px;
 }
 
+.listofrequest .usersss-wrraper,
+.sfcon .all-users-list .usersss-wrraper{
+	display:flex;
+	align-items:center;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	padding-left: 5px;
+	justify-content:space-between;
+	border-bottom:1px solid #e6e6e6;
+	padding-right:15px;
+	margin-bottom:15px;
+	page-break-after:10px;
+	border-bottom-color: #f1f1f1;
+	background-color: #d9d9d9;
+	color:#000;
+}
+
+.listofrequest .usersss-wrraper .w-btn-fr button,
+.all-users-list .usersss-wrraper button{
+	border: none;
+	color: black;
+	background-color: #8f7f63;
+	padding: 10px;
+	font-size: 0.9em;
+}
+
+.listofrequest .usersss-wrraper .w-btn-fr button:hover,
+.all-users-list .usersss-wrraper button:hover{
+	background-color: #b8b0a4;
+}
 .users-list a{
 	display:flex;
 	align-items:center;
@@ -622,29 +731,46 @@ input[type=file]::file-selector-button:hover {
 	color:#000;
 }
 
+.listofrequest .usersss-wrraper .usersss,
+.all-users-list .usersss-wrraper .usersss{
+	display:flex;
+	align-items:center;
+	color: black;
+}
+
 .users-list a .content{
 	display:flex;
 	align-items:center;
 }
 
-
+.listofrequest .usersss-wrraper .usersss p,
+.all-users-list .usersss-wrraper .usersss p,
 .users-list a .content p{
 	color:#67676a;
 }
 
 
-
-
+.listofrequest .usersss-wrraper .details,
+.all-users-list .usersss-wrraper .details,
 .users-list a .details{
 	margin-left:10px;
 }
 
+.listofrequest .details span,
+.all-users-list .details span,
 .users-list .details span{
 	font-size:18px;
 	font-weight:500;
 }
 
-:is(.bogartBtn, .users-list ) .content img{
+.listofrequest .usersss img,
+.all-users-list .usersss img{
+	height:60px;
+	width:60px;
+	border-radius: 50%;
+}
+
+:is(.bogartBtn, .users-list, ) .content img{
 	height:60px;
 	width:60px;
 }
@@ -652,12 +778,12 @@ input[type=file]::file-selector-button:hover {
 .bogartBtn .status-dot,
 .users-list a .status-dot{
 	font-size:12px;
-	color:#468669;
+	color:greenyellow;
 }
 
 /*gagamitin ang class na ito sa php para mapakita kung offline ang users*/
 
-.users-list a .status-dot.offline{
+.users-list a .status-dot.Offline{
 	color:#ccc;
 }
 
@@ -665,8 +791,81 @@ input[type=file]::file-selector-button:hover {
 
 .chat-area header{
 	display:flex;
+	justify-content: space-between;
+	position: relative;
+}
+
+
+
+.menubtn .in button{
+	background:none;
+	font-weight: bold;
+	border: none;
+	color:white;
+	width: 100%;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+.menubtn .in button:hover{
+	background-color:whitesmoke;
+	color:black;
+}
+
+
+
+
+
+.menubtn .in {
+	width:400px;
+	height:100px;
+	background-color: grey;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content:space-around;
+	border-radius: 7px;
+}
+
+.menubtn{
+	height:70vh;
+	background:#f7f7f7;
+	padding:10px 30px 20px 30px;
+	box-shadow: insert 0 32px 32px -32px rgb(0 0 0 / 5%),
+	            insert 0 -32px 32px -32px rgb(0 0 0 / 5%);
+
+	display:flex;
+	align-items: center;
+	justify-content:center;
+}
+
+.chat-area header .left{
+	display:flex;
 	align-items:center;
 	padding: 18px 30px;
+}
+
+.chat-area header .right{
+	display:flex;
+	align-items:center;
+}
+
+.chat-area header .right button{
+	background:none;
+	border:none;
+	margin-right:15px;
+	width:15px;
+	height:25px;
+	border-radius: 3px;
+}
+
+.chat-area header .right button:hover{
+	border:solid 2px black;
+	
+}
+
+.chat-area header .right button i{
+	font-size:20px;
 }
 
 .chat-area header .back-icon{
@@ -691,7 +890,7 @@ input[type=file]::file-selector-button:hover {
 .chat-box,
  .g-chat-box{
 	overflow-y:auto;
-	height:450px;
+	height:70vh;
 	background:#f7f7f7;
 	padding:10px 30px 20px 30px;
 	box-shadow: insert 0 32px 32px -32px rgb(0 0 0 / 5%),
@@ -729,6 +928,15 @@ input[type=file]::file-selector-button:hover {
     border-radius:18px 18px 0 18px;	
 }
 
+.outgoing .details img,
+.sender .details img{
+	width:300px;
+	height:300px;
+	object-fit:contain;
+	border-radius:10px;
+}
+
+
 .chat-box .incoming,
 .g-chat-box .reciever{
 	display:flex;
@@ -736,10 +944,11 @@ input[type=file]::file-selector-button:hover {
 	
 }
 
-.chat-box .incoming img,
+.chat-box .incoming .smsg,
 .g-chat-box .reciever img{
 	height:35px;
 	width:35px;
+	border-radius: 50%;
 	
 }
 
@@ -757,18 +966,28 @@ input[type=file]::file-selector-button:hover {
 	border-radius:18px 18px 18px 0 ;	
 }
 
+.incoming .details img,
+.reciever .details img{
+	width:300px;
+	height:300px;
+	object-fit:contain;
+	border-radius:10px;
+}
+
 .reciever{
 	flex-direction:column;
 }
 
 .reciever .nnmm {
-	padding-bottom:1px;
+	padding-bottom:2px;
 	color:#333;
 	font-size:0.7em;
 	margin-left:27px;
 	margin-right:auto;
 	max-width:calc(100% - 130px);
 }
+
+
 
 .Mconchat .chat-area header .leftside{
 	display:flex;
@@ -783,16 +1002,18 @@ input[type=file]::file-selector-button:hover {
 
 /*typing area code*/
 
-.chat-area .typing-area{
-	padding: 18px 400px 18px 18px;
+
+
+.chat-area .typing-area .tpi{
+	padding: 18px 1px 18px 18px;
 	display:flex;
 	justify-content:space-between;
-	
+	width:100%;
 }
 
 .typing-area input{
 	height:45px;
-	width:calc(100% - 58px);
+	width:calc(100% - 100px);
 	font-size:17px;
 	border:1px solid #ccc;
 	padding:0 13px;
@@ -800,7 +1021,8 @@ input[type=file]::file-selector-button:hover {
 	outline:none;
 }
 
-.typing-area button{
+.typing-area .tbtnt,
+.typing-area .tbtntimg{
 	width:55px;
 	border:none;
 	outline:none;
@@ -811,13 +1033,37 @@ input[type=file]::file-selector-button:hover {
 	cursor:pointer;
 }
 
-body{
-margin:0;
-overflow-x:hidden;
+.typing-area .tpi .like{
+	width:50px;
+	border:none;
+	background: none;
+	margin-left:8px;
+	padding-bottom:4px;
+	cursor:pointer;
+}
+
+.typing-area .tpi .like i{
+	font-size: 35px;
+	text-align:center;
 }
 
 
 
+
+.hidden-file-input {
+	display: none;
+  }
+  
+  .custom-file-label {
+	padding: 10px 20px;
+	border-radius: 5px;
+	cursor: pointer;
+  }
+  
+  .custom-file-label:hover {
+	background-color: #2980b9;
+  }
+  
 
 /* verify area*/
 
@@ -904,9 +1150,305 @@ overflow-x:hidden;
   }
   
   /*dito nag sisimula sa settings*/
+
+
+
+
+
+
+  /*image naman dito*/
+
+.picon{
+	width:100%;
+	height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	background:#343434;
+	
+}
+
+.picon button{
+	object-fit:fill;
+}
+
+.picon button{
+	width:35px;
+	height:30px;
+	position:fixed;
+	top:5%;
+	left:5%;
+	background:none;
+	border:none;
+}
+
+.picon button i{
+	font-size:35px;
+	color:#cacaca;
+}
+
+
+/*dito yung info*/
+
+
+
+.info-main {
+	width:100%;
+	background: yellow;
+	height:100vh;
+	display: flex;
+	flex-direction:row;
+}
+
+.info-main .left{
+	width:40%;
+	height: 100vh;
+	background:white;
+	border-right: #333 solid 3px;
+}
+
+
+.info-main .left .user-friend{
+	color:#cacaca;
+	padding-top: 15px;
+	padding-left: 20px;
+	padding-bottom: 5px;
+}
+
+.info-main .left .bio{
+	width:100%;
+	height: auto;
+	background: white;
+	padding:11px 25px 11px 25px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+}
+
+.info-main .left .pro{
+	width:100%;
+	height: auto;
+	background:white;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+}
+
+.info-main .left .pro .details{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	font-size: 1.5em;
+	padding-bottom: 10px;
+}
+
+.info-main .left .pro .details p{
+	font-size: 0.7em;
+}
+
+.info-main .left .pro .details .fo{
+	margin-top: 7px;
+	font-size: 0.5em;
+}
+
+.info-main .left .pro img{
+	width: 100px;
+	height: 100px;
+	border-radius: 80px;
+	margin:10px 20px 10px 10px;
+}
+
+.info-main .left .btn-pro{
+	width: 100%;
+	height:auto;
+	display: flex;
+	justify-content:space-evenly;
+	align-items: center;
+	background-color: white;
+	padding-top: 10px;
+}
+
+.info-main .left .btn-pro button{
+	height:35px;
+	border-radius: 10px;
+	border: 1px solid whitesmoke;
+	box-shadow: #67676a;
+	background-color: whitesmoke;
+	font-weight: bold;
+}
+
+.info-main .left .btn-pro .backk,
+.info-main .left .btn-pro .follow{
+	width:40%;
+}
+
+.info-main .left .btn-pro .eed {
+	width:55%;
+}
+
+.info-main .left .btn-pro .eedi {
+	width:45%;
+}
+
+.info-main .left .btn-pro .chatme {
+	width:10%;
+}
+
+
+
+
+
+.info-main .right{
+	width:60%;
+	height: 100vhvh;
+	background-color: blue;
+	overflow-y:auto;
+}
+
+.info-main .right .friend-list{
+	background:violet;
+	width: 100%;
+	height: auto;
+}
+
+.info-main .right .right-nav{
+	width:100%;
+	height:8vh;
+	display:flex;
+	flex-direction:row;
+	justify-content:space-between;
+	align-items:center;
+	background:rgba(0,0,0,0.9);
+	border-bottom:green solid 4px;
+}
+
+
+/*dito yung update profile*/
+
+
+
+.updatep{
+	width: 100%;
+	height: 100vh;
+	background-color: black;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.update-inner{
+	width:30%;
+	height: auto;
+	background:#f7f7f7;
+	padding:10px 30px 20px 30px;
+	box-shadow: insert 0 32px 32px -32px rgb(0 0 0 / 5%),
+						insert 0 -32px 32px -32px rgb(0 0 0 / 5%);
+	border-radius: 40px;
+}
+
+.update-inner .cperr{
+	color: #721c24;
+	background:#f8d7da;
+	padding:8px 10px;
+	text-align:center;
+	border-radius:5px;
+	margin-bottom:10px;
+	margin-top: 7px;
+	border:1px solid #f5c6cb;
+	display: none;
+}
+
+.update-inner .change-btn{
+	margin-top: 23px;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+}
+
+.update-inner .change-btn .subtn{
+	height: 35px;
+	width: 56%;
+	background:#333;
+}
+
+.update-inner .change-btn .change-back{
+	width: 40%;
+	height: 35px;
+	background:red;
+}
+
+.update-inner .change-btn .subtn,
+.update-inner .change-btn .change-back{
+	border:none;
+	font-size:17px;
+	font-weight:400;
+	color:#fff;
+	border-radius:5px;
+	cursor:pointer;
+}
+
+
+.update-inner .change-btn input{
+	width: 100%;
+}
+
+.update-inner .input .update-input{
+	display: flex;
+	flex-direction: column;
+	margin-top: 10px;
+}
+
+.update-inner .input .update-input input{
+	width: 100%;
+	height: 40px;
+	border-radius: 7px;
+	margin-top: 10px;
+}
+
+
+
+.image-container {
+	position: relative;
+	display: inline-block;
+  }
   
- 
-  
+  .file-input {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0; /* Make the input element invisible */
+	cursor: pointer; /* Change cursor to pointer when hovering */
+  }
+
+.update-inner .img-con{
+	width:100%;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.update-inner .img-con img{
+	width: 150px;
+	height: 150px;
+	border-radius: 75%;
+	align-items: center;
+}
+
+
+/*friend naman dito*/
+
+.friend-list {
+	padding: 4px 3px 3px 3px;
+	
+}
+
+
+
+
   @media only screen and (max-width: 960px) {
 	.vform {
 		height: 55vh;
@@ -922,36 +1464,36 @@ overflow-x:hidden;
      .chat-box,
 		.g-chat-box{
 			overflow-y:auto;
-			height:450px;
+			height:80vh;
 			background:#f7f7f7;
 			padding:10px 30px 20px 30px;
 			box-shadow: insert 0 32px 32px -32px rgb(0 0 0 / 5%),
 						insert 0 -32px 32px -32px rgb(0 0 0 / 5%);
 		}
+
+		.chat-area .typing-area .tpi{
+			padding:0;
+			display:flex;
+			justify-content:space-between;
+			
+		}
+
+		/*update settings*/
+
+        .update-inner{
+			width:100%;
+			height:100vh;
+			border-radius: 0;
+        }
 }
 
-@media (max-width: 720px), (max-width: 700px), (max-width: 436px) {
-	.footer {
-		text-align: left;
-		padding: 5%;
-	}
-	.footer .row ul li {
-		display: block;
-		margin: 10px 0px;
-		text-align: left;
-	}
-	.footer .row a i {
-		margin: 0% 3%;
-	}
-}
 
-@media (max-width: 700px) {
-	.chat-area .typing-area {
-		padding: 18px 30px;
-		display: flex;
-		justify-content: space-between;
-	}
 
+
+
+
+@media (max-width:900px) {
+	
 	.top .nav-links {
 		display: none;
 	}
@@ -1024,14 +1566,15 @@ overflow-x:hidden;
 		background: #fff;
 		width: 100%;
 		height: 100vh;
-	}
-	.chatWrapper {
 		border-radius: 0px;
-		height: 100vh;
 	}
-}
+	
 
-@media (max-width: 436px) {
+	.mbogart .typing-field button{
+		width:55px;
+	    height: 40px;
+	}
+
 	.wrapper {
 		border-radius: 0px;
 		height: 100vh;
@@ -1048,5 +1591,52 @@ overflow-x:hidden;
 	.menu-cp {
 		display: none;
 	}
+
+	.footer {
+		text-align: left;
+		padding: 5%;
+	}
+	.footer .row ul li {
+		display: block;
+		margin: 10px 0px;
+		text-align: left;
+	}
+	.footer .row a i {
+		margin: 0% 3%;
+	}
+}
+
+@media (max-width:900px) {
+
+	.outgoing .details img,
+		.sender .details img{
+			width:200px;
+			height:200px;
+	}
+
+	.incoming .details img,
+    .reciever .details img{
+		width:200px;
+		height:200px;
+    }
+
+	
+}
+
+@media (max-width:400px) {
+
+	.outgoing .details img,
+	.sender .details img{
+			width:150px;
+			height:150px;
+	}
+
+	.incoming .details img,
+    .reciever .details img{
+		width:150px;
+		height:150px;
+    }
+
+	
 }
 

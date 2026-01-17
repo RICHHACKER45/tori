@@ -1,41 +1,46 @@
 <?php
-     while($row = mysqli_fetch_assoc($sql)){
-		      $sql2 = "SELECT * FROM messages WHERE (incoming_msg_id = {$row['unique_id']}
-			           OR outgoing_msg_id = {$row['unique_id']}) AND (outgoing_msg_id = {$outgoing_id}
-			           OR incoming_msg_id = {$outgoing_id}) ORDER BY msg_id DESC LIMIT 1";
-					   
-			  $query2 = mysqli_query($conn, $sql2);
-			  $row2 = mysqli_fetch_assoc($query2);
-			  if(mysqli_num_rows($query2) > 0){
-				  $result = $row2['msg'];
-			  }else{
-				    $result = "No message available";
-			  }
-				  
-			 //para maputol ang message sa display
-			 (strlen($result) > 28) ? $msg = substr($result, 0, 28).'...' : $msg = $result;
-			 //makikita kung ikaw ba ang nag chat
-			 ($outgoing_id == isset($row2['outgoing_msg_id'])) ? $you = "You: " : $you = " " ;
+while ($row = mysqli_fetch_assoc($sql)) {
+    $statement = mysqli_prepare($conn, "SELECT * FROM messages WHERE (incoming_msg_id = ? OR outgoing_msg_id = ?) AND (outgoing_msg_id = ? OR incoming_msg_id = ?) ORDER BY msg_id DESC LIMIT 1");
+    mysqli_stmt_bind_param($statement, "iiii", $row['unique_id'], $row['unique_id'], $outgoing_id, $outgoing_id);
+    mysqli_stmt_execute($statement);
+    $query2 = mysqli_stmt_get_result($statement);
+    $row2 = mysqli_fetch_assoc($query2);
 
-			 
-			
-			 
-			 
-			 //titignan kung ang users ay active o hindi
-			 ($row['status'] == "Offline now") ? $offline = "offline" : $offline = "";
-			
-			  $output .= '<a href="chatArea.php?user_id='.$row['unique_id'].'">
-		                   <div class="content">
-			               <img src="../images/' .$row['img'].'" alt="">
-			                <div class="details">
-			                   <span>'. $row['fname'] . " " . $row['lname'] .'</span>
-			                   <p>'. $you . $msg .'</p>
-			                </div>
-			               </div>
-			               <div class="status-dot '.$offline.'"><i class="fas fa-circle"></i></div>
-		                 </a>';
-						 
-	 }
-	 
-	 
+    if (mysqli_num_rows($query2) > 0) {
+        $extension = substr($row2['msg'], -4);
+        $extension = strtolower($extension);
+        $validExtensions = array(".jpg", ".jpeg", ".png", ".gif");
+        $result = (in_array($extension, $validExtensions)) ? "Sent a photo" : htmlspecialchars($row2['msg']);
+    } else {
+        $result = "No message available";
+    }
+
+    $msg = (strlen($result) > 28) ? substr($result, 0, 28).'...' : $result;
+
+    if (isset($row2['outgoing_msg_id'])) {
+        if ($outgoing_id == $row2['outgoing_msg_id']) {
+            $you = "You: " . $msg;
+        } else {
+            $you = " " . $msg;
+        }
+    } else {
+        $you = $msg;
+    }
+
+    $offline = ($row['status'] == "Offline now") ? "offline" : " ";
+
+    $fname = htmlspecialchars($row['fname']);
+    $lname = htmlspecialchars($row['lname']);
+
+    $output .= '<a href="chatArea.php?user_id=' . $row['unique_id'] . '&name=' . $row['fname'] . '">
+                   <div class="content">
+                       <img src="../images/' . htmlspecialchars($row['img']) . '" alt="" loading="lazy">
+                       <div class="details">
+                           <span>' . $fname . " " . $lname . '</span>
+                           <p>' . $you . '</p>
+                       </div>
+                   </div>
+                   <div class="status-dot ' . $offline . '"><i class="fas fa-circle"></i></div>
+               </a>';
+}
 ?>

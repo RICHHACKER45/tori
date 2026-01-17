@@ -1,0 +1,16 @@
+
+
+
+RewriteBase /Tori/display/
+RewriteCond %{ENV:REDIRECT_STATUS} !200
+RewriteRule (.*)\.php$ $1 [R=301,L,QSA,NC]
+
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php
+
+
+
+
+
